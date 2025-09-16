@@ -1,0 +1,106 @@
+/* Josh's Custom CSS Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+.background-section {
+  flex: 0 0 auto;
+  position: relative;
+  max-width: 600px;
+}
+
+.background {
+  height: 100vh;
+  width: auto;
+  object-fit: contain;
+}
+
+.background-caption {
+  position: absolute;
+  bottom: 0.5rem;
+  left: 0.5rem;
+  background: white;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+}
+
+body {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.form-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+.form-container {
+  text-align: center;
+  max-width: 900px;
+  width: 100%;
+  padding: 2rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem 2rem;
+  padding: 2rem 0;
+}
+
+form .full-width {
+  grid-column: 1 / -1;
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+form input, form select, form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input:focus, form select:focus, form textarea:focus {
+  border-color: #007BFF;
+  box-shadow: 0 0 0 2px #007BFF;
+  outline: none;
+}
+
+form button[type="submit"] {
+  padding: 0.75rem;
+  background-color: #007BFF;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+form button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+form small {
+  font-size: 0.875rem;
+  color: #666;
+}

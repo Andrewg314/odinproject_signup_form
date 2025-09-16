@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Form</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <figure class="background-section">
+    <img src="assets/background.jpg" alt="Background Image" class="background" />
+    <figcaption class="background-caption">
+      Photo by <a href="https://unsplash.com/@thejoltjoker?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Johannes Andersson</a> on <a href="https://unsplash.com/photos/two-brown-deer-beside-trees-and-mountain-UCd78vfC8vU?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+    </figcaption>
+  </figure>
+
+  <section class="form-section">
+    <div class="form-container">
+      <h1>Signup Form</h1>
+      <form>
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <div>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter a password" required>
+        </div>
+
+        <div>
+          <label for="confirm-password">Confirm Password</label>
+          <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+        </div>
+
+        <div>
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender" required>
+            <option value="">Select your gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="full-width">
+          <label>
+            <input type="checkbox" name="terms" required>
+            I agree to the <a href="#">terms and conditions</a>
+          </label>
+        </div>
+
+        <div class="full-width">
+          <button type="submit">Sign Up</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</body>
+</html>
